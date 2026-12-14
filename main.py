@@ -3,9 +3,9 @@
 import os
 
 ENTRY = (
-    "Thanks for Friday's 11:47pm 'no rush, just flagging' \u2014 we both know "
-    "'no rush' means you'll check Monday at 8:03am whether my weekend panic "
-    "was punctual."
+    "Love how my idea needed three weeks of 'let's circle back' before it "
+    "became your idea in Thursday's all-hands, complete with my typo on "
+    "slide 4."
 )
 
 
